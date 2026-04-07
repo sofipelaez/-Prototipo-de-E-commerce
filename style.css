@@ -6,6 +6,70 @@ body {
   color: white;
 }
 
+/* HEADER NEON */
+.header-neon {
+  text-align: center;
+  padding: 30px;
+  margin-bottom: 40px;
+  border-radius: 20px;
+  
+  background: rgba(255, 255, 255, 0.03);
+  
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  
+  position: relative;
+}
+
+/* Borde neon */
+.header-neon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 2px;
+  
+  background: linear-gradient(90deg, #00f5ff, #8a2be2, #ff00c8);
+  
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+    
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* Título */
+.header-neon h1 {
+  font-size: 50px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  
+  color: #fff;
+  text-shadow: 
+    0 0 5px #00f5ff,
+    0 0 10px #8a2be2,
+    0 0 20px #ff00c8;
+}
+
+/* Subtítulo */
+.header-neon p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #ccc;
+}
+
+
+.header-neon:hover {
+  box-shadow: 
+    0 0 20px #00f5ff,
+    0 0 40px #8a2be2;
+  transition: 0.3s;
+}
+
 h1 {
   text-align: center;
   margin-bottom: 30px;
@@ -71,6 +135,7 @@ button:last-of-type {
   color: white;
   width: 70%;
   border-radius: 8px;
+
 }
 
 button:hover {
